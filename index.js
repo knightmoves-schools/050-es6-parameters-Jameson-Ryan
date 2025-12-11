@@ -3,5 +3,6 @@ function calculateTotal(subtotal, shipping = 2.50) {
 }
 
 function printTopThreeHeadlines(...headlines) {
-  return headlines[0] + \n + headlines[1] + \n + headlines[2];
+  return headlines[0] + '\n' + headlines[1] + '\n' + headlines[2];
 }
+
